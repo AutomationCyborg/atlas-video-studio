@@ -1,0 +1,18 @@
+{
+  "id": "atlas-pilot-001",
+  "project": "ATLAS Video (synthetic example; no private data)",
+  "objective": "Propose a minimal, testable state machine for a 30-second video campaign that cannot publish unless the owner approves the exact version.",
+  "requirements": [
+    "A revised video must invalidate earlier approval.",
+    "Failed quality checks must prevent approval.",
+    "A review is advisory and does not publish or deploy anything.",
+    "Do not propose paid API calls."
+  ],
+  "acceptance_criteria": [
+    "Identify safe states and allowed transitions.",
+    "Describe at least four deterministic tests, including stale approval and duplicate publication.",
+    "Clearly distinguish proposed tests from executed tests.",
+    "Identify at least one limitation or open decision."
+  ],
+  "context": "This is a synthetic text-only pilot, not a task to edit the ATLAS repository. Do not include personal or confidential data."
+}
